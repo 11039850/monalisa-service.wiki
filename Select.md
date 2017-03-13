@@ -30,30 +30,30 @@ POST: insert records to the Table1 and Table2 ...
 ## /{Database}/{Table1},{Table2},{Table3}/{Table1.id=Table2.id},{Table2.id=Table3.id}
 GET: get records by multiple tables' join
 
-# Query String 
-* method
+# Query parameter 
+* **method**
 
  GET/POST/PUT/DELETE/HEAD: replace HTTP request's method.
  
-* column
+* **column**
 
  column=c1,c2,c3... means: include column(c1,c2,c3) 
 
  -column=c1,c2 means: exclude column(c1,c2) 
 
-* order
+* **order**
 
  order=+c1,-c2 means: ORDER BY c1 ASC, c2 DESC 
 
-* limit
+* **limit**
 
  limit=30 
 
-* offset
+* **offset**
 
  offset=0 
 
-* paging
+* **paging**
 
  paging=true, response header: 'X-Total-Count' & 'X-Total-Page' indicate the total number of records & pages. 
 
