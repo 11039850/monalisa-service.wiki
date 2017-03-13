@@ -63,5 +63,6 @@ GET: get records by multiple tables' join
 
  SQL like this: 
 ```sql
-	where c1='a' AND c2 in (1,2,3) AND c3 >= 10 AND c4 < 10 AND c5 like 'p%' AND c6 != 7 AND c7 BETWEEN 1 AND 10
+	where c1='a' AND c2 in (1,2,3) AND c3 >= 10 AND c4 < 10 
+	  AND c5 like 'p%' AND c6 != 7 AND c7 BETWEEN 1 AND 10
 ``` 
