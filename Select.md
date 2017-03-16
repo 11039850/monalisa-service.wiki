@@ -59,10 +59,12 @@ GET: get records by multiple tables' join
 
 * Other query parameters are considered as filter conditions
 
- c1=a&c2=(1,2,3)&c3>=10&c4<10&c5~p*&c6!=7&c7=[1,10] 
+  For example:
+ 
+  c1=a&c2=(1,2,3)&c3>=10&c4<10&c5~p*&c6!=7&c7=[1,10] 
 
- SQL like this: 
+  SQL like this: 
 ```sql
-	where c1='a' AND c2 in (1,2,3) AND c3 >= 10 AND c4 < 10 
+	WHERE c1='a' AND c2 in (1,2,3) AND c3 >= 10 AND c4 < 10 
 	  AND c5 like 'p%' AND c6 != 7 AND c7 BETWEEN 1 AND 10
 ``` 
